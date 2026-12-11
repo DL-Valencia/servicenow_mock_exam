@@ -1,0 +1,4322 @@
+{
+  "id": "cis-sm",
+  "code": "CIS-SM",
+  "title": "CIS-SM: Certified Implementation Specialist – Service Mapping",
+  "category": "ServiceNow Mainline",
+  "description": "Practice 124 verified questions across all topics in CIS-SM: Certified Implementation Specialist – Service Mapping.",
+  "createdAt": "2026-12-11T07:04:58.264Z",
+  "updatedAt": "2026-12-11T07:05:00.534Z",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which one of the following best describes Datasource Precedence Rules?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Consists of one or more Identifier Entries that specify the Criterion attributes that uniquely identify a CI",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Reclassifies CIs into parent or child tables",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Allows the ability to assign a priority to data sources if multiple data sources are authorized to update the same table or table attributes",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Specifies the order of which data sources can create records in the CMDB",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Datasource precedence rules assign priorities among authorized data sources when multiple sources can update the same table or table attributes, preventing lower-priority sources from overwriting higher-priority updates.\n\n**Learn more:** [ServiceNow: Create a reconciliation rule for a non-CMDB table](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/create-reconciliation-rule-non-cmdb.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which of the following best describes what happens when Discovery is configured with 3 MID Servers in a Load Balance Cluster and Shazzam cluster support is disabled?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All three MID Servers will be used during the Port Scan phase and all three will be used during the classification phase.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Only one MID Server will be used during the Identification phase and all three will be used during the exploration phase.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Only one MID Server will be used during the Port Scan phase and all three will be used during the classification phase.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "All three MID Server will be used during the Identification phase and only one will be used during the exploration phase.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Shazzam cluster support is the setting that distributes Shazzam (port-scan) processing among multiple MID Servers in a cluster. When it is disabled, a single MID Server performs the port scan, while the load-balanced cluster can use all three MID Servers for classification work.\n\n**Learn more:** [ServiceNow Discovery Schedule form reference](https://www.servicenow.com/docs/r/zurich/it-operations-management/discovery/discovery-schedule-form.html?contentId=hdp_fDI~ice9v16C4T1Qnw)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Which of the following describes the outcome of this UNIX command?\n\n`cat /home/ubuntu/lbappinfo`",
+      "options": [
+        {
+          "label": "A",
+          "text": "List all files and directories under the lbappinfo directory",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Determine if a file starting with lbappinfo exists in the ubuntu directory",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Display any lines in the lbappinfo file containing the word cat",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Display the contents of the file lbappinfo",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "`cat` outputs the contents of the file named by its path to standard output.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Given the CMDB class hierarchy shown, which Configuration Item (CI) types are included in a report run on the Server [cmdb_ci_server] table?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1783959442843-07erhqrt.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "CIs defined directly in Server [cmdb_ci_server] table and all parent classes",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "CIs defined directly in Server [cmdb_ci_server] table and all child classes",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "CIs defined directly in the Server [cmdb_ci_server] table",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A report on an extended parent table includes records defined directly on that table and records from its child tables. Therefore, Server records and descendant server-class records, including Windows Server, Linux Server, and UNIX Server, are included; records from ancestor classes are not.\n\n**Learn more:** [ServiceNow: Report on extended tables](https://www.servicenow.com/docs/r/now-intelligence/reporting/t_AccessFieldExtendedTable.html?contentId=MAYCjybBvd0vQwY9A7C8gw) · [ServiceNow: Table extension and classes](https://www.servicenow.com/docs/r/platform-administration/table-administration-and-data-management/table-extension-and-classes.html?contentId=tcFq_LsUEHYP0jZ1YWKwsg)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 5,
+      "question": "In Service Mapping, which of the following is true when a target host has already been discovered and is in the CMDB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The host will be deleted in the CMDB and a new host record will be created during Service Mapping discovery.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "The host will be immediately rediscovered, but only the changes will be updated in the CMDB during Service Mapping discovery.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The host will be immediately rediscovered and updated in the CMDB during Service Mapping discovery.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The host will not be rediscovered during Service Mapping discovery.",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Service Mapping verifies whether the hosting device already exists in the CMDB and triggers Discovery to identify and add the host only if it does not exist. An existing discovered host is therefore not rediscovered as part of this process.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/xanadu/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Which of the following is a characteristic of a service in the context of ServiceNow Service Mapping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Never contains cloud based elements",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "May not always be written to the CMDB",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Often comprised of more than 50 configuration items",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Performs a single or few limited specialized operations",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "An application or business service is an offering delivered to customers that performs one or a few limited, specialized operations. Service Mapping represents the supporting configuration items and their relationships in the CMDB.\n\n**Learn more:** [How to Use a Service Map](https://www.servicenow.com/community/itom-blog/how-to-use-a-service-map/ba-p/2270763) · [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 7,
+      "question": "In the image, which of the following best describes the lower icons?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1783959315543-u037gayh.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "The connections from HAProxy are to other CIs that had errors during discovery.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "The connections from HAProxy are application clusters.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The connections from HAProxy could not be identified and are marked as a Generic Application.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The connections from HAProxy are marked as boundaries.",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "In Service Mapping, a boundary stops discovery from following outgoing connections beyond that point. Generic application CIs use a gear icon in the base system, whereas the depicted lower markers indicate boundary connections.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/pattern-based-discovery.html?contentId=WzwKGC2Qnqj8C1afviBjKg) · [Discover CIs identified as generic applications](https://www.servicenow.com/docs/r/washingtondc/it-operations-management/service-mapping/create-pattern-from-generic-application.html?contentId=4zYj4SP8GpFQ062sOCu2Ww)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 8,
+      "question": "When using a Delimited Text Parsing Strategy, which delimiter and position will extract `2014` from the following string?\n\n`2014/02/07-17:49:36`",
+      "options": [
+        {
+          "label": "A",
+          "text": "Delimiter of space and position 1",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Delimiter of / and position 0",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Delimiter of / and position of 1",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Delimiter of 2014 and position 1",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Delimited-text parsing in ServiceNow Pattern Designer uses one-based positions. Splitting the string on `/` makes `2014` the first token, at position 1. Position 0 is not the first-token position in this parsing strategy.\n\n**Learn more:** [Extending Patterns — delimited parsing positions](https://www.servicenow.com/community/itom-articles/extending-patterns/ta-p/2326816)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Within the CMDB, all application CI types/classes are child classes of which parent class?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Database Instance [cmdb_ci_db_instance]",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Software [cmdb_ci_software]",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Installed Software [cmdb_ci_installed_software]",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Application [cmdb_ci_appl]",
+          "isCorrect": true
+        },
+        {
+          "label": "E",
+          "text": "Licenses [cmdb_ci_license]",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Application CI classes inherit from the Application class [cmdb_ci_appl], the CMDB class used for applications that deliver services and manage business processes.\n\n**Learn more:** [ServiceNow CMDB tables descriptions](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/cmdb-tables-details.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Which of the following identifies what **MID** stands for in MID Server?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Monitoring, Integration, and Discovery",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Management, Integration, and Discovery",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Management, Instrumentation, and Discovery",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Monitoring, Instrumentation, and Discovery",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "MID is not an acronym.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "In ServiceNow, MID Server stands for Management, Instrumentation, and Discovery.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Which of the following items are automatically created when using the map option **Create pattern from generic application**?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Discovery Pattern, CI Type/Class, Process Classifier",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "CI Type/Class, Process Classifier, Identification Rule",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Process Classifier, Connection Section, Discovery Pattern",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Identification Rule, CI Class/Class, Identification Section",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Creating a simplified pattern from a generic application creates the application CI type/class, its process classification (process classifier), and a discovery pattern assigned to that CI type. Identification rules and pattern connection or identification sections are not automatically created by this action.\n\n**Learn more:** [Discover CIs identified as generic applications](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/create-pattern-from-generic-application.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 12,
+      "question": "On the Dependency View map, which button must be selected to see the related services for a configuration item?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vertical",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Group",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Details",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Force",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "In ServiceNow Dependency Views, the Details control displays related information for the selected configuration item, including related services. Vertical and Force select map layouts, and Group changes how items are grouped.\n\n**Learn more:** [ServiceNow Dependency Views map menus and controls](https://www.servicenow.com/docs/r/Ir~NPf1dr8MGFXQE6QlBoQ/w_KjZkUXS6ORP8N7RmiPsg)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Which of the following ECC Queue records holds the XML payload returned by the MID Server for processing by the ServiceNow instance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Input, Pending",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Input, Ready",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Output, Pending",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Output, Ready",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A MID Server’s returned result is an inbound message to the ServiceNow instance, so it is stored as an **Input** ECC Queue record. When the result is ready for the instance to process, the record state is **Ready**. ServiceNow documents that a result returning to the MID Server for transmission to the instance creates an input record in the ready state.\n\n**Learn more:** [ServiceNow: The ECC queue for Discovery](https://www.servicenow.com/docs/r/it-operations-management/discovery/r_DiscoveryStatusECCQueue.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Assume that an Apache Web Server Identifier Entry is configured as shown:\n\n![Question Image](https://cdn.examcademy.com/images/questions/1783959322923-1cumbtdv.png)\n\nIf the Apache Web Server Discovery Pattern includes a step to collect Configuration file data but does **not** include a step to collect Version information, what happens when a Service Mapping discovery runs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An identification error will occur.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The Apache Web Server CI will be reclassified as a Web Server CI.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The Apache Web Server configuration item will be discovered successfully and either inserted or updated in the CMDB.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "A duplication error will occur.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "With **Allow null attribute** disabled, all criterion attributes in an identifier entry must have values for IRE to attempt identification. Since Version is a configured criterion attribute but is not collected, the payload lacks the minimum required matching attributes and Service Mapping produces an identification error.\n\n**Learn more:** [Create a CI identification rule](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/t_CreateCIIdentificationRule.html) · [IRE error messages](https://www.servicenow.com/docs/r/zurich/servicenow-platform/configuration-management-database-cmdb/id-engine-error-messages.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 15,
+      "question": "In Service Mapping, which of the following must be available or created beforehand in order to create a Discovery Pattern?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Process Classifier",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Identification Rule",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "CI Type/Table",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Application Service",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A Discovery Pattern is associated with the CI type that it discovers. Before creating the pattern, the target application must have a corresponding CI type and CI classification; if the required type does not exist, create the CI type/table first.\n\n**Learn more:** [Create or customize patterns](https://www.servicenow.com/docs/en-US/bundle/zurich-it-operations-management/page/product/service-mapping/task/t_CreatePatternPatDef.html) · [Create CI types for Service Mapping and Discovery](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/t_CreateCITypeForSM.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 16,
+      "question": "In Service Mapping, which icon indicates a credential error on the Service map?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yellow triangle",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Yellow circle",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Red circle",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Red triangle",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A yellow triangle is the Service Mapping map indicator for a credential error, alerting the user that discovery could not authenticate with the configured credentials.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Which of the following is a valid format for entering SSH Private Key credentials?",
+      "options": [
+        {
+          "label": "A",
+          "text": "PEM",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "PGP",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "PDP",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "PMI",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PEM is a standard text encoding for private keys and is accepted for SSH private-key credentials. PGP, PDP, and PMI are not SSH private-key formats.\n\n**Learn more:** [Jenkins JClouds Plugin documentation](https://plugins.jenkins.io/jclouds-jenkins/)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 18,
+      "question": "Which of the following represents items that can be created using the CI Class Manager?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Service Candidates, Identification Rules, Data Refresh Rules, Dependency Rule",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Tables & Columns, Identification Rules, Identifier Entries, Dependencies and Reconciliation Rules",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Identification Rules, Tables & Columns, Dependency Rules, Service Groups",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Identifier Entries, Process Classifiers, Reconciliation Rules, Data Refresh Rules",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "CI Class Manager centrally manages CMDB class definitions, including CI classes (tables) and columns, and its Identification and Reconciliation Engine configuration supports identification rules, identifier entries, dependent relationship rules, and reconciliation rules.\n\n**Learn more:** [ServiceNow CI Class Manager](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/ci-class-manager-landing-page.html) · [ServiceNow: Create a CI class](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/t_CreateCIType.html?contentId=gulNQcIL7wf6aBBzIztOrQ)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Which scheduled job is installed with the Service Mapping Plus (`sn_sm_scoped_app`) application?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Update business service status",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Update statistics for application service readiness dashboard",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Update query based services",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Generate entry point candidates from netflow and netstat data",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Service Mapping installs the **Generate entry point candidates from netflow and netstat data** scheduled job. It runs daily, scans TCP connection data, and creates candidate entry points used when mapping multiple application services in bulk.\n\n**Learn more:** [Components installed with Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/components-installed-with-service-mapping.html?contentId=7RMCX3V3P7oQCayu57IbTQ)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 20,
+      "question": "Which of the following regular expressions can be used to capture `198.51.100.207` from this string?\n\n`jdbc:198.51.100.207`",
+      "options": [
+        {
+          "label": "A",
+          "text": "jdbc:([\\d\\.]+)",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "jdbc:([\\d[1-3]+\\.+])",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "jdbc:([\\d]+)",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "jdbc:([\\d\\.+])",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "`[\\d\\.]` matches a digit or a literal period, and the trailing `+` repeats that match one or more times, allowing the capture group to include the entire dotted IPv4 address.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 21,
+      "question": "Which of the following in the CMDB Identification and Reconciliation application enables a CMDB administrator to define authorized data sources that may update a CMDB table or a set of table attributes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reclassification Tasks",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Identification Rules",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Datasource Precedence Rules",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Reconciliation Rules",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Reconciliation Rules define which data sources are permitted to update CMDB configuration-item records and their attributes, including source precedence when multiple sources provide data. Identification Rules are used to identify matching CIs rather than authorize updates.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 22,
+      "question": "Service Mapping gives Operators visibility in Agent Workspace without requiring them to leave the Workspace UI. This visibility includes which items associated with the CI? (select 2)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Releases",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Problems",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Incidents",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Alerts",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Service Mapping surfaces operational CI context for triage, including current incidents and alerts associated with the configuration item. These records let Operators assess service health and active impact directly in the workspace.\n\n**Learn more:** [Exploring Service Observability](https://www.servicenow.com/docs/r/it-operations-management/service-observability/exploring-service-observability.html)",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 23,
+      "question": "When setting up SNMP credentials, which of the following statements are true? (select 2)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only SNMP v1/v2 is supported",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "SNMP v1/v2/v3 is supported",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "SNMP Read Only account is required",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "SNMP Read/Write account is required",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "SNMP v1, v2, and v3 are supported. An SNMP read-only account is sufficient for polling and retrieving monitoring data; read/write access is not required.",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 24,
+      "question": "Which of the following best represents the range of Configuration Item (CI) types discovered when Service Mapping runs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hardware, Installed Software, Network Gear",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Physical Components, Logical Components, Certificates",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Applications, Licenses, IP Addresses",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Cloud Services, Applications, CI Relationships",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Hardware, Licenses, CI Relationships",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping discovers and maps the application components that support a service, collecting their configuration data in the CMDB. This includes application CIs together with relevant software/license and IP-address records; CI relationships describe dependencies between CIs rather than being CI types themselves.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html) · [Exploring Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/service-mapping-get-started.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 25,
+      "question": "Which statement describes the functionality of ServiceNow Discovery?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Performs Vertical Discovery",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Performs Up Down Discovery",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Performs Horizontal Discovery",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Performs Top Down Discovery",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "ServiceNow Discovery performs horizontal discovery by scanning an organization’s infrastructure to identify devices, software, and related configuration items.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 26,
+      "question": "After Service Mapping discovery has run, you receive the following error:\n\n`Service Mapping Error: Failed to identify CI on host myHostName The application port 1433 is closed`\n\nWhich of the following describes the reason for this error?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The application process is NOT up and running on the host",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The Discovery Pattern is NOT configured to collect information on the port",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The Identification Rule is NOT configured correctly",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The Entry Point is NOT configured correctly",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A closed application port means no application process is listening for connections on port 1433 on the host. Service Mapping uses the entry point’s host and service port to begin discovery; an inactive application process leaves that port unavailable.\n\n**Learn more:** [ServiceNow: Entry point attributes](https://www.servicenow.com/docs/r/washingtondc/it-operations-management/service-mapping/r_EntryPointsforBizSvcDef.html) · [ServiceNow: Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 27,
+      "question": "In ServiceNow Discovery, which of the following phases is responsible for mapping application-to-host relationships?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Port Scan",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Classification",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Identification",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Exploration",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Exploration phase collects detailed information about a discovered host, including its running applications, and creates the relationships between application CIs and the host on which they run.\n\n**Learn more:** [Exploring Discovery](https://www.servicenow.com/docs/r/it-operations-management/discovery/c_GetStartedWithDiscovery.html) · [Application Dependency Mapping (ADM) for Discovery](https://www.servicenow.com/docs/r/it-operations-management/discovery/r_ApplicationDependencyMapping.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 28,
+      "question": "What details are required to discover a service using Service Mapping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "MID Server, Network Diagram, Entry Point",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Credentials, Application name, MID Server",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "MID Server, IP Range, Load Balancer",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Credentials, MID Server, Entry Point",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Service Mapping starts top-down discovery from a defined entry point. A MID Server performs communication with devices and applications in the network, and credentials provide the access needed to discover the relevant hosts and applications.\n\n**Learn more:** [Prerequisites for performing top-down discovery using Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/prerequisites-service-mapping.html) · [Top-down discovery](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/populate-app-service-top-down.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 29,
+      "question": "Which Service Mapping technique is suitable for small application services that change infrequently and need high availability?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tag-Based Mapping",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Dynamic CI Group",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Manual Services",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Top-Down Mapping",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Manual Services are appropriate for small, stable application services because administrators or owners explicitly maintain their CIs and dependencies. This provides a predictable, static service definition for availability-critical services that do not change often. ServiceNow describes manual service maps as administrator-maintained and best suited to static services.\n\n**Learn more:** [ServiceNow: Multi-source service mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/multi-source-service-mapping.html?contentId=CL5AEbtczNVAVs9M_cRGvA) · [ServiceNow: Service instances (Application services)](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/application-services.html?contentId=wEzQiWvI18CwVks2KwFvLQ)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 30,
+      "question": "In Service Mapping, when discovery starts, which execution strategy is used to run Identification Sections?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Identification Sections are executed randomly until one is successful and if more than one section is successful an error will be displayed.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Identification Sections are executed randomly and the data gathered by the successful sections are merged.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Identification Sections are executed one by one in the order they are listed and the last section that is successful will be used.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Identification Sections are executed one by one in the order they are listed until the first successful match which concludes the Identification phase.",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Identification Sections run sequentially in the order listed. The Identification phase ends when the first section successfully matches the entry point and identifies the CI. ServiceNow documentation describes the MID Server running pattern identification sections to find the entry-point match; after successful identification, subsequent discovery processing can continue.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 31,
+      "question": "When creating a Connection Section in Pattern Designer, which host should you configure in Debug Mode to discover connection information from Host A to Host B?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Host B",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Neither Host A or Host B",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Host A and Host B",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Host A",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Pattern Designer connection sections detect a CI’s outbound connections. Connection information for a path that originates on Host A is therefore collected by debugging against Host A; Host B is the destination of that discovered dependency.\n\n**Learn more:** [Fine-tune patterns using traffic-based discovery](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/connection-section-traffic-based.html?contentId=3KEu_2dl0akFhEL7P5171Q) · [Create or customize patterns](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/t_CreatePatternPatDef.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 32,
+      "question": "During ServiceNow Discovery, approximately how many host IP addresses are port-scanned when a Discovery Schedule is configured with the following IP network?\n\n`180.181.0.0/16`",
+      "options": [
+        {
+          "label": "A",
+          "text": "~5 million",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "~1 million",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "~65 thousand",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "~500,000 thousand",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An IPv4 `/16` network contains 65,536 addresses. Discovery does not scan the network or broadcast address for an IP network, leaving 65,534 host addresses, which is approximately 65 thousand.\n\n**Learn more:** [Discovery IP address configuration](https://www.servicenow.com/docs/r/it-operations-management/discovery/discovery-ip-address-configuration.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 33,
+      "question": "How many ServiceNow instances can a single MID Server connect to?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Up to 255",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Up to maximum allowable memory",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A MID Server has one configured, associated ServiceNow instance. Its `url` configuration parameter specifies the URL of that single associated instance, so one MID Server connects to one ServiceNow instance.\n\n**Learn more:** [ServiceNow — MID Server parameters](https://www.servicenow.com/docs/r/servicenow-platform/mid-server/mid-server-parameters.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 34,
+      "question": "Which of the following identifies the three minimum components required to discover a service that contains baseline supported operating systems, infrastructure, and applications?",
+      "options": [
+        {
+          "label": "A",
+          "text": "MID Server, IP Range, and Subnet Mask",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "MID Server, IP Range, Entry Point",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "MID server, Entry Point, and Credentials",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "MID Server, Entry Point, and Subnet Mask",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A MID Server provides network connectivity for discovery, an entry point establishes the starting component, and credentials allow Discovery to connect to and identify the supported operating systems, infrastructure, and applications. ServiceNow documentation states that Discovery uses credentials to connect to devices and probes, while MID Servers perform the network-side discovery work.\n\n**Learn more:** [Configuring Discovery](https://www.servicenow.com/docs/r/it-operations-management/discovery/c_DiscoveryConfiguration.html) · [Get started with credentials](https://www.servicenow.com/docs/r/platform-security/connections-and-credentials/credentials-getting-started.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 35,
+      "question": "Which of the following describes the skills a Service Mapping administrator or implementer should possess? (select 4)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Understanding of XML, Regex, Delimited text, and JSON",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Understanding of protocols such as HTTP, TCP, SNMP, SOAP, and REST",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Scripting capabilities with respect to Unix and Windows commands",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Intermediate or above Windows and Unix administration skills",
+          "isCorrect": true
+        },
+        {
+          "label": "E",
+          "text": "Sufficient skills to build an enterprise web site",
+          "isCorrect": false
+        },
+        {
+          "label": "F",
+          "text": "Understanding of relational database theory",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping administrators and implementers need operating-system administration skills, knowledge of the protocols used to identify and trace application dependencies, and the ability to work with discovery data, regular expressions, and scripting. These capabilities support mapping, troubleshooting, and maintaining service instances; enterprise website construction and relational database theory are not core requirements in the documented Service Mapping skill profile.\n\n**Learn more:** [Building Out Your ITOM Support Team](https://www.servicenow.com/community/itom-blog/building-out-your-itom-support-team/ba-p/2272947) · [Control user access to application services](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/control-user-access-to-business-services.html)",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 36,
+      "question": "In Pattern Designer, when using the **Parse File** operation, which of the following are available parsing strategies?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Delimited Text, XML File, Regular Expressions, Command Line Unix Style",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Delimited Text, XML File, Debug Mode, Command Line Unix Style",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Regular Expression, Position From End, String Search Point, Ini File",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Vertical File, XML File, Delimited File. Database File",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Parse File operation supports Delimited Text, XML File, Regular Expressions, and Command Line Unix Style as parsing strategies. Debug Mode is an execution and troubleshooting mode, not a parsing strategy.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 37,
+      "question": "What does the confidence level indicate on the Application Service Readiness Dashboard?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The probability of a connection belonging to application services",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The frequency of scheduled jobs for a connection",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The readiness state of all prerequisites",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The probability of servers hosting the application",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The confidence level represents the likelihood that a suggested connection is part of an application service. ServiceNow uses it to help assess whether a traffic-based connection should be included in service mapping.\n\n**Learn more:** [Application service readiness dashboard in configurable workspace](https://www.servicenow.com/docs/r/u7nZu9GEUxWr9UkuDmbe6w/HjhPK5Q5MhbP7EC8ptCT2Q)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 38,
+      "question": "Which of the following best describes the process Service Mapping uses to run a command on a target device?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Service Mapping provides a task with the command that the MID Server collects, the MID Server executes the command on the target device, and returns the result to the ServiceNow instance in an XML payload.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The MID Server decides what command to execute, executes the command on the target device, and returns the result to the ServiceNow instance in an XML payload.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Service Mapping sends a request to the target device to execute a command, and the target device returns the result to the ServiceNow instance through the MID Server.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Service Mapping sends a request to the target device to execute a command, and the target device returns the result to the ServiceNow instance.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping supplies the command in a task for the MID Server. The MID Server retrieves the work through the ECC Queue, executes the command on the target device, and reports the results back to the ServiceNow instance. ECC Queue payloads use XML, including returned result data.\n\n**Learn more:** [MID Server ECC Queue](https://www.servicenow.com/docs/r/servicenow-platform/mid-server/ecc-queue-mid-server.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 39,
+      "question": "Which three overall calculated CMDB health scores are displayed on the CMDB Health Dashboard?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Compliance, Completeness, Audit",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Compliance, Correctness, Reconciled",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Correctness, Completeness, Duplicates",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Compliance, Correctness, Completeness",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The CMDB Health Dashboard aggregates CMDB health into the three KPI scores of Compliance, Correctness, and Completeness. Duplicates are evaluated as a Correctness sub-metric rather than as a separate overall score. ServiceNow documents these as the three calculated CMDB Health KPIs.\n\n**Learn more:** [CMDB Health KPIs and metrics](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/r_CMDBHealthMetrics.html) · [View CMDB Health Dashboard](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/c_MonitorCMDBHealth.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 40,
+      "question": "What information is displayed by the Top 10 Service Issues report in ML-powered Service Mapping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The training status of application fingerprints percentage",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "A summary of all active scheduled jobs",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "A list of application services most affected by ML-related issues",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The readiness status of all application services affected by ML-related issues",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Top 10 Service Issues report identifies up to 10 application services that have the largest number of machine-learning-related issues, highlighting the services most affected by those issues.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 41,
+      "question": "Which of the following regular expressions could parse the value `5.2.0` from this string?\n\n`Version 5.2.0`",
+      "options": [
+        {
+          "label": "A",
+          "text": "Version (\\.*)",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Version\\s+(\\d+\\.\\d+\\.\\d+)",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Version (\\d+)",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Version (\\d+).(\\d+).(\\d+)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "`\\s+` matches the whitespace following `Version`, and `(\\d+\\.\\d+\\.\\d+)` captures the complete three-part numeric version `5.2.0`. Escaping each period ensures it is interpreted as a literal period rather than a wildcard character.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 42,
+      "question": "Which of the following reasons might lead a prospect to purchase ServiceNow Event Management? (select 3)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Determine impacted services from a given event/alert.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Provide software deployment capabilities to patch problem infrastructure.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Automatically generate incidents for certain classes of alerts.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Provide state of the art monitoring capabilities across a wide array of different types of infrastructure.",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Consolidate events from disparate monitoring tools into a consolidated central system.",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "ServiceNow Event Management aggregates and correlates alerts from multiple monitoring tools into a centralized operational view. It maps alerts to CMDB configuration items and service dependencies to determine business-service impact, and alert automations can automatically create incidents. Infrastructure monitoring and software patch deployment are separate capabilities rather than core Event Management functions.\n\n**Learn more:** [ServiceNow Event Management](https://www.servicenow.com/products/event-management.html) · [Explore ITOM AIOps](https://www.servicenow.com/docs/r/it-operations-management/exploring-itom-aiops.html)",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 43,
+      "question": "Which of the following Linux commands can a non-root user use to return the process ID that is listening on port 8080?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sudo netstat -an -p TCP | grep :8080",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "sudo netstat -anp | grep :8080",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "netstat -anp | grep :8080",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "netstat -an -pid * | grep :8080",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "`netstat -anp` displays numeric socket information together with the associated process/program details, and `grep :8080` filters that output to port 8080. Running it through `sudo` gives a non-root user the privileges needed to view PID information for processes they may not own.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 44,
+      "question": "Which of the following primarily determines how ServiceNow Discovery classifies computers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "WMI",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "CPU Type",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Operating System",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "NetBIOS name",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "ServiceNow classifies computer configuration items according to the operating system detected, such as Windows, UNIX, or Linux. WMI is a discovery communication mechanism for Windows, and CPU type and NetBIOS name are discovered attributes rather than the primary class determinant.\n\n**Learn more:** [Standard import set tables](https://www.servicenow.com/docs/r/zurich/integrate-applications/system-import-sets/r_StandardImportSetTables.html?contentId=CYRl01x2xOOQuC2HJmBq0Q)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 45,
+      "question": "Which of the following can be used to let patterns search for additional attributes and alter discovery logic defined in an Identification Section, without changing the baseline pattern and potentially affecting upgrades?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Add step(s) to the pattern’s Identification Section.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Add step(s) to the pattern’s Connection Section.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Add step(s) to the pattern’s Extension Section.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Add step(s) to the pattern’s Update Set.",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Add step(s) directly to the NDL code.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A pattern’s Extension Section adds supplemental discovery steps after successful identification while leaving the baseline Identification Section unchanged. This preserves the baseline pattern and reduces upgrade-impact risk.\n\n**Learn more:** [Enhance patterns without changing their identification sections](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/modify-pattern-using-extensions.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 46,
+      "question": "Which of the following lists most accurately describes the multi-tier architecture of an actual service?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Load Balancer > Web Server Cluster > Database > Application Server Cluster",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Load Balancer > WebSphere MQ > Database > Web Server Cluster",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Load Balancer > Web Server Cluster > Application Server Cluster > Database",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Load Balancer > Web Server Cluster > Middleware > Database > Application Server Cluster",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A standard multi-tier service uses a load balancer to distribute incoming traffic to a web-server tier. The web tier forwards dynamic work to an application-server tier, which accesses the database tier.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 47,
+      "question": "Service Mapping uses which table to create tag-based maps?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application [cmdb_ci_appl]",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Application Service [cmdb_ci_service_discovered]",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Servers [cmdb_ci_servers]",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Key Value [cmdb_key_value]",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Tag-based Service Mapping relies on discovered CI tags, which Discovery and Cloud Provisioning and Governance populate in the Key Value [cmdb_key_value] table. Service Mapping uses the matching tag values to create application services.\n\n**Learn more:** [Tag-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/tag-based-mapping.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 48,
+      "question": "Which of the following describes the relationship between the Application Server [cmdb_ci_app_server] table and the Application [cmdb_ci_appl] table?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application Server [cmdb_ci_app_server] table is the base table to the Application [cmdb_ci_appl] table",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Application [cmdb_ci_appl] table is extended from the Application Server [cmdb_ci_app_server] table",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Application Server [cmdb_ci_app_server] table is the child table to the Application [cmdb_ci_appl] table",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Application Server [cmdb_ci_app_server] table is the parent table to the Application [cmdb_ci_appl] table",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Application Server [cmdb_ci_app_server] extends the Application [cmdb_ci_appl] class, making it a child table in the CMDB hierarchy. In ServiceNow table inheritance, a table that extends another table is the child class, while the table being extended is the parent class.\n\n**Learn more:** [Table extension and classes](https://www.servicenow.com/docs/r/platform-administration/table-administration-and-data-management/table-extension-and-classes.html) · [CMDB tables descriptions](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/cmdb-tables-details.html?contentId=rHIqQF8D8rwJoMrBCjGH7A)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 49,
+      "question": "In the following Discovery Log image, what does the green **S** represent?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1783968639162-u5wosydw.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "A library in the Connection Section of a pattern",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "A step in the Connection Section of a pattern",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "A step in an Identification Section of a pattern",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "A library in an Identification Section of a pattern",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An **S** nested under a connectivity node represents a step within the pattern’s Connection section. The color communicates the step’s execution/result state, while the S identifies it as a step.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 50,
+      "question": "What is the term for a defined relationship between two Configuration Items (CIs), such as **Runs on**, **Depends On**, or **Contains**?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CI Attribute",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Application to Application Relationship",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Relationship Type",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "CI Dependency",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A CMDB relationship links two CIs through a relationship type. “Runs on,” “Depends on,” and “Contains” are standard examples of relationship types.\n\n**Learn more:** [ServiceNow: CI relationships in the CMDB](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/c_CIRelationships.html) · [ServiceNow: CMDB record types](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/r_CMDBRecordTypes.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 51,
+      "question": "Assume that Reconciliation Rules (Reconciliation Definitions) are configured identically for both data sources, ServiceNow and ServiceWatch, for the Application `[cmdb_ci_appl]` table, and that the following Data Source Precedence Rules are configured.\n\nWhich of the following statements is true?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1783959305922-ij64rp8h.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "If an Application CI is discovered with a Data Source, ServiceNow, then if the same Application CI is discovered by the Data Source, Altiris, an update will be allowed.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "If an Application CI is discovered with a Data Source, ServiceWatch, then if the same Application CI is discovered by the Data Source, ServiceNow, an update will be allowed.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "If an Application CI is discovered with a Data Source, ServiceNow, then if the same Application CI is discovered by the Data Source, ServiceWatch, an update will be allowed.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "If an Application CI is discovered with a Data Source, ServiceWatch, then if the same Application CI is discovered by the Data Source, Altiris, an update will be allowed.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "For a given CMDB class and attribute set, the data source with the lower precedence order value has higher priority. ServiceWatch has order 100, which is higher precedence than ServiceNow at order 200. Consequently, ServiceWatch is allowed to update an Application CI that ServiceNow previously discovered, whereas ServiceNow cannot override ServiceWatch's values.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 52,
+      "question": "In Service Mapping, which log can help determine which Patterns, Identification Sections, Connection Sections, and Steps were attempted?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pattern Log",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "ECC Log",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Service Mapping Log",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Discovery Log",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Pattern Log records pattern execution details, including the pattern-level activity needed to troubleshoot which identification and connection logic and associated steps ran. ServiceNow documents pattern logs as pattern-execution logs.\n\n**Learn more:** [Discovery CLI commands](https://www.servicenow.com/docs/r/washingtondc/it-operations-management/discovery/discovery-cli-commands.html) · [Discovery properties](https://www.servicenow.com/docs/r/it-operations-management/discovery/r_DiscoveryProperties.html?contentId=nAdOkxdVSItcy~_vNc28pA)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 53,
+      "question": "In Service Mapping, which of the following best describes the discovery process after an Entry Point has been configured?",
+      "options": [
+        {
+          "label": "A",
+          "text": "For each pattern that supports the Entry Point Type, run all the Identification Sections and run all Extension Sections.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "For each pattern that supports the Entry Point Type, run Identification Sections until one finishes successfully and then run all Extension Sections for the pattern.",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "For each pattern that supports the Entry Point Type, run all the Identification Sections that finish successfully and then run each Extension Section for the pattern.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "For each pattern that supports the Entry Point Type, run Identification Sections until one finishes successfully and then run Extensions Sections until one finishes successfully.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "For every pattern that supports the Entry Point Type, Service Mapping runs Identification Sections until one succeeds. It then runs all Extension Sections for that pattern to extend discovery from the identified entry point.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 54,
+      "question": "Which value is set for the **Discovery source** field when Service Mapping discovers an application?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Discovery",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Application Service",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "ServiceNow",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Service Mapping",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Applications discovered through Service Mapping have `ServiceNow` set as their CMDB Discovery source. Service Mapping uses the platform’s identification and reconciliation processes while it performs top-down discovery.\n\n**Learn more:** [Discovery patterns used by ITOM Visibility](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/c_MappingPatternsCustomization.html?contentId=OrjDdxEmYq9WhFy_pDyTJA) · [Identification and Reconciliation Engine (IRE)](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/ire.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 55,
+      "question": "In the following image, what does the black arrow at the top indicate?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1784225695536-p30or0f4.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "The firewall protecting the service",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "The connection from the upstream service",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The router interface to the service",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The entry point to the service",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The top connector represents the service’s entry point: it is where incoming traffic enters the LTM-mode service flow.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 56,
+      "question": "When creating a Discovery Pattern, which of the following operations terminates the Identification or Connection Section when a condition is not met?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Set Parameter Value",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Merge Table",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Filter Table",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Match",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Match operation checks a condition and stops the current Identification or Connection section when that condition does not match.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 57,
+      "question": "In Event Management, which of the following rules permits automatic task creation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Alert Management",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Event",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Task",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Alert Correlation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Alert Management Rules can automate actions on alerts, including creating tasks. Event Rules process events, while Alert Correlation Rules correlate related alerts rather than create tasks.\n\n**Learn more:** [ServiceNow CIS Event Management Blueprint](https://www.servicenow.com/community/s/cgfwn76974/attachments/cgfwn76974/training-certifications-forum/12409/1/cis-event-management-blueprint.pdf)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 58,
+      "question": "Which Service Mapping technique uses patterns to identify configuration information and create process-to-process connections?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tag-Based Mapping",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Top-Down Mapping",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Manual Services",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Dynamic CI Group",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Top-Down Mapping uses Service Mapping patterns to discover configuration details and trace dependencies between processes, producing process-to-process connections for the mapped service.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 59,
+      "question": "Which of the following is a public IP address?",
+      "options": [
+        {
+          "label": "A",
+          "text": "172.20.5.9",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "225.16.0.5",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "192.168.100.100",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "10.0.6.8",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The private IPv4 address ranges include 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16. Thus 172.20.5.9, 192.168.100.100, and 10.0.6.8 are private. The remaining option, 225.16.0.5, is the intended non-private choice, although it is technically a multicast address rather than a public unicast address.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 60,
+      "question": "In Service Mapping Pattern Designer, which operation is used to create outbound connections?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Parse connection",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Create URL",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Match connection",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Create reference",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Create connection",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Create connection operation records information about outbound connections from a discovered configuration item to other configuration items, allowing Service Mapping to map those dependencies.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 61,
+      "question": "Which Service Mapping technique removes the licensing requirement and enables quick visualization by using list filters or CMDB queries?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Top-Down Mapping",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Dynamic CI Group",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Tag-Based Mapping",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Manual Services",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A Dynamic CI Group groups configuration items according to shared criteria, including list-filter and CMDB-query results, to populate a small application service. This approach provides quick visualization without requiring an ITOM Visibility license.\n\n**Learn more:** [ServiceNow: 5 Approaches to Take on Your Service Mapping Journey](https://www.servicenow.com/community/itom-articles/5-approaches-to-take-on-your-service-mapping-journey/ta-p/2420726) · [ServiceNow: CMDB groups](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/cmdb-groups.html?contentId=37AF4OUuAGE~bjuHem~6AA)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 62,
+      "question": "Which ServiceNow Store application gives customers access to new patterns outside a major product release?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Discovery and Service Mapping Patterns",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "CMDB CI Class Models",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Service Graph Data Visualizer",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "ITOM Visibility Pattern Extensions",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Discovery and Service Mapping Patterns is the ServiceNow Store application used to deliver new and updated discovery patterns independently of major family releases; those Store-delivered patterns are later incorporated into major ServiceNow versions.\n\n**Learn more:** [Discovery patterns used by ITOM Visibility](https://www.servicenow.com/docs/en-US/bundle/xanadu-it-operations-management/page/product/service-mapping/concept/c_MappingPatternsCustomization.html) · [Discovery and Service Mapping Patterns release notes](https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-patterns.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 63,
+      "question": "ServiceNow Discovery requires only a domain user with local administrator rights to discover Windows hosts as part of a successful ServiceNow Discovery implementation; however, which of the following targets will not be discovered?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Windows Active Directory Servers",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Windows DHCP Servers",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Windows Domain Controller Servers",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Windows DNS Servers",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Windows Domain Controller Servers cannot be discovered using only a domain user’s local-administrator rights, because domain controllers do not use local user and group accounts in the manner of Windows member servers. Discovery of a domain controller requires an appropriately privileged domain account.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 64,
+      "question": "Which Identifier Entry configuration option must be set to **true** to try a match using the Application Rule Identification Rule when no match is found through a more specific Identification Rule?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Allow fallback to parent’s rules",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Allow null attribute",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Criterion attributes",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Applies to",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Independent",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Enabling fallback to parent rules allows identification to proceed to the parent Application Rule Identification Rule after a more-specific Identification Rule does not find a match.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 65,
+      "question": "In ServiceNow Discovery, during which of the following phases is a server's RAM value discovered?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Port scan",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Classification",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Classification and Identification",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Identification and Exploration",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Server RAM is detailed CI information collected by exploration probes. ServiceNow documentation states that exploration probes gather detailed CI information and identifies memory as information returned by default exploration probes; identification precedes and enables the exploration stage.\n\n**Learn more:** [Discovery classifiers](https://www.servicenow.com/docs/r/it-operations-management/discovery/discovery-classifiers.html) · [How Discovery identifiers work](https://www.servicenow.com/docs/r/it-operations-management/discovery/c_HowDiscoveryIdentifiersWork.html?contentId=wR1lIbwSkx6H5KJyR130Ew)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 66,
+      "question": "Which of the following best describes the output of this regular expression?\n\n`([\\w\\d\\-\\.]+)`",
+      "options": [
+        {
+          "label": "A",
+          "text": "Match a single character in the list between one and unlimited times.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Match a single character in the list one time.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Match a single character in the list between one and three times.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Match a single character in the list between one and ten times.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The character class matches permitted characters—word characters, digits, hyphens, and periods—and the `+` quantifier matches that character class one or more times with no maximum limit.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 67,
+      "question": "In Pattern Designer, which of the following best describes the **Create Connection** step?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Provides information about integrations to the host",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Provides information about relationships between cluster members",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Provides information about outbound connections to other CIs",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Provides information about relationships between the host and installed software",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Create Connection step records outbound connections from the currently discovered CI to other configuration items. ServiceNow describes discovery patterns as detecting a CI’s attributes and its outbound connections.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 68,
+      "question": "Which of the following methods are used to start discovery for a service? (select 3)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Map multiple services suggested by Service Mapping by discovering the load balancers in an enterprise.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Map multiple services by importing entry points from a CSV file.",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Map a single service defined by configuring an entry point.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Map services suggested by the discovery of MID Servers in an enterprise.",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Map services based on Assets stored in the CMDB.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Classic Service Mapping can initiate service discovery in bulk from candidates derived from discovered load balancers, or from service candidates imported from a CSV file. It can also initiate discovery for one service by defining that service’s entry-point attributes. MID Server discovery is not a service-candidate mapping method, and CMDB asset records by themselves do not initiate this workflow.\n\n**Learn more:** [Application service mapping using classic Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/c_DefineMapBusinessServices.html) · [Map multiple application services suggested by classic Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/map-business-services-in-bulk.html?contentId=WY5mmL3P4u2_~N54As63lQ)",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 69,
+      "question": "Which of the following ServiceNow application KPIs would improve the most directly from visibility into a service map created by Service Mapping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Problem Management: Number of Incidents per Known Problem",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Incident Management: Mean Time to Resolve",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Event Management: Signal to Noise Ratio",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Change Management: Number of Major Changes",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping reveals the configuration items that compose an application service and their dependencies, giving incident responders the service context needed to identify impact and troubleshoot more quickly. This reduces Incident Management Mean Time to Resolve (MTTR).\n\n**Learn more:** [Multi-source service mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/multi-source-service-mapping.html?contentId=CL5AEbtczNVAVs9M_cRGvA)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 70,
+      "question": "Which of the following is the most common risk that may negatively affect a Service Mapping engagement?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The customer external firewall does not meet the requirements needed for the Service Mapping MID Server to communicate with their ServiceNow Instance.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "MID server resource requirements are beyond capacity of the customer.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Customer security team is not made aware early enough in the engagement of the credential requirements.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Customer is not using Active Directory for credential authentication.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping requires appropriate credentials for discovery and application mapping. If the customer’s security team is not informed early about credential requirements, credential review and approval can delay or block the engagement.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 71,
+      "question": "In Service Mapping, when discovery begins, what execution strategy is used to run Connection Sections?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Connection Sections are executed one by one and connections will result from each successful section.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Connection Sections are executed randomly and connections will result from each successful section.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Connection Sections are executed one by one in the order they are listed until the first successful section.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Connection Sections are executed one by one in the order they are listed with a connection created from the last successful section.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Connection Sections run sequentially in their configured order, and execution stops once the first section succeeds. This prevents later Connection Sections from running after a valid connection has been established.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 72,
+      "question": "Service Mapping discovery has been run against a customer service and has discovered the CI shown below. The customer states that Apache should have an outgoing connection to Tomcat. Which of the following could be the issue?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1783968639761-6w2lnbew.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "No Connection Section is defined for Apache to Tomcat.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Process is offline for Tomcat.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "No Tomcat CI Type is defined.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "No Identification Rule is defined for Tomcat.",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Credentials are not configured for Tomcat.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping discovers outbound application dependencies through connection sections in the source application’s pattern. Without an Apache-to-Tomcat connection section, Service Mapping has no pattern logic to detect and map that outgoing dependency.\n\n**Learn more:** [Fine-tune patterns using traffic-based discovery](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/connection-section-traffic-based.html?contentId=3KEu_2dl0akFhEL7P5171Q)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 73,
+      "question": "After load balancers are discovered in a customer environment, under which of the following Service Mapping Home page tiles might service candidates be displayed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Map",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Fix",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Approve",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Completed",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Review",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping extracts entries from load balancers, converts them into candidate entry points, and creates service candidates. The bulk-mapping workflow accesses those candidates through **Additional options** under the **Map** tile by selecting **View Candidates List**. [ServiceNow documentation](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/map-business-services-in-bulk.html?contentId=WY5mmL3P4u2_~N54As63lQ)\n\n**Learn more:** [Map multiple application services suggested by classic Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/map-business-services-in-bulk.html?contentId=WY5mmL3P4u2_~N54As63lQ)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 74,
+      "question": "Which action, if omitted, will prevent changes to a discovery pattern connection section from taking effect?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Publishing the updated pattern",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Saving the updated pattern",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Exporting the updated pattern",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Saving the updated connection section",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Publishing makes ServiceNow Discovery and Service Mapping use the pattern for discovery and mapping, creating a new active pattern version. Saving alone retains the edits without making that updated version take effect.\n\n**Learn more:** [ServiceNow: Finalize a pattern](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/t_FinalizePatternPatDef.html?contentId=SF0jXtg5bcWzR1SPEMKr1w)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 75,
+      "question": "Which of the following describes the way a MID Server communicates with a ServiceNow instance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Initiates on HTTPS",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Responds on HTTPS",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Responds on HTTP",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Initiates on HTTP",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A MID Server initiates an outbound HTTPS/TLS connection to the ServiceNow instance, typically over port 443; it does not require inbound connections from the instance. ServiceNow documents that MID Servers communicate with the instance on port 443 using SSL and that no inbound connections are required.\n\n**Learn more:** [ServiceNow Network security](https://www.servicenow.com/docs/r/platform-security/network-security.html) · [ServiceNow MID Server certificate check policies](https://www.servicenow.com/docs/r/servicenow-platform/mid-server/mid-security-checks.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 76,
+      "question": "To start configuring tag-based services, where must tag values be defined?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tag categories",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Tag catalogs",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Tag-based service families",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Tag libraries",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Tag categories define the allowed tag values used to classify configuration items for tag-based service mapping. Tag-based service families consume those predefined category values rather than defining them themselves.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 77,
+      "question": "An entry point is configured for an application service, with an application load balancer as the initial target.\n\nWhat is the primary cause if the application load balancer is not discovered?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There is no Identification Section correctly configured for the load balancer.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "There is no Connection Section correctly configured for the load balancer to downstream CIs.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "There is no valid credential configured for the load balancer.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The entry point given is a user-facing IP and it needs to be replaced with the management IP.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping discovers the initial CI only when an applicable pattern Identification Section matches the entry point. Connection Sections discover outbound, downstream relationships after the CI has been identified. A client-facing IP is ordinarily the correct entry point for an application service.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html) · [Create or customize patterns](https://www.servicenow.com/docs/r/washingtondc/it-operations-management/discovery-and-service-mapping-patterns/t_CreatePatternPatDef.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 78,
+      "question": "The Ignite application being discovered requires credentials that differ from those of its host operating system. Which of the following best explains how to enter those credentials?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Add the credential to the Credentials table and choose type “Applicative” and the appropriate CI Type for the Ignite application",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "In the Identification Section of the Pattern for the Ignite CI Type, choose the Change user operation and enter the credentials in the appropriate fields",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Add the credentials to the appropriate Ignite CI Type attributes",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Add the credential to the Credentials table and choose type “Other” and the appropriate CI Type for the Ignite application",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "ServiceNow uses applicative credentials when an application requires authentication separate from its host. Create the credential in the Credentials table, select the **Applicative** credential type, and associate it with the appropriate CI type for the application.\n\n**Learn more:** [ServiceNow — Applicative credentials](https://www.servicenow.com/docs/r/yokohama/platform-security/connections-and-credentials/applicative-creds.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 79,
+      "question": "Which of the following states how frequently the ServiceNow instance sends a synthetic transaction through the Heartbeat probe to a MID Server?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Every 1 minute",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Every 5 minutes",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Every 10 minutes",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Every 3 minutes",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A ServiceNow instance sends a synthetic transaction through the Heartbeat probe to each MID Server every 5 minutes; it uses the response to monitor whether the MID Server is functioning and communicating properly.\n\n**Learn more:** [ServiceNow: MID Server heartbeat](https://www.servicenow.com/docs/en-US/bundle/zurich-servicenow-platform/page/product/mid-server/reference/r_MIDServerHeartbeat.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 80,
+      "question": "Which option describes the common set of protocols that Service Mapping uses to discover target CIs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "LDAP, SNMP, HTTP",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "SSH, SMTP, HTTP",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "SSH, SMTP",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "WMI, SSH, SNMP",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Service Mapping relies on the common Discovery protocols WMI, SSH, SNMP, and HTTP. WMI supports Windows targets, SSH supports Unix/Linux targets, and SNMP supports network devices; therefore, the listed set of WMI, SSH, and SNMP is valid. [ServiceNow Port probes](https://www.servicenow.com/docs/r/it-operations-management/discovery/r_PortProbes.html)\n\n**Learn more:** [ServiceNow — Port probes](https://www.servicenow.com/docs/r/it-operations-management/discovery/r_PortProbes.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 81,
+      "question": "In the image, which of the following best describes what is occurring?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1784225694987-vjrnx9ew.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "The administrator is using the Command Line Console to determine if this host has any processes with a process ID of 8080",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "The administrator is using the Command Line Console to count how many processes are listening",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The administrator is using the Command Line Console to determine if this host has any processes using port 8080",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The administrator is using the Command Line Console to determine if the MID Server is communicating",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "`netstat -an | findstr 8080` filters the host’s numeric network-connection and listening-port output for port 8080. A `LISTENING` entry for local port 8080 shows that a service is using that port. Process IDs are not displayed without the `-o` option. Microsoft documents that `netstat -a` shows listening TCP and UDP ports and `-n` displays addresses and port numbers numerically.\n\n**Learn more:** [netstat | Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 82,
+      "question": "In a Discovery Pattern, which configuration lets a step in an Identification Section be skipped while the pattern proceeds to the subsequent step?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Set a precondition on a step such as \"1 Equals 2\"",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Select the option \"Terminate if not found\"",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Set a temporary variable in the step called \"skip\"",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Enable Debug Mode",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A step with a false precondition is not evaluated, so the pattern bypasses that step and continues with the next one. Setting the precondition to `1 Equals 2` makes the condition always false.\n\n**Learn more:** [Create New or Modify Patterns](https://www.servicenow.com/community/itom-articles/create-new-or-modify-patterns/ta-p/2295761)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 83,
+      "question": "When working with the Pattern Designer, from which operation is a Regular Expression parsing strategy available?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Set variable",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Match",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Create connection",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Parse file",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The **Parse file** operation reads file content and supports defining its parsing method, including a Regular Expression strategy for extracting values from that content.\n\n**Learn more:** [ServiceNow Community: Parse file in Pattern Designer](https://www.servicenow.com/community/itom-forum/parse-file-in-pattern-designer-strange-issues-help/td-p/967438)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 84,
+      "question": "Which address must Service Mapping have to discover a Load Balancer that is not already present in the CMDB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Management IP address",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "MAC address",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Public IP address",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "MIB address",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping relies on Discovery to identify a new load balancer, and Discovery uses the load balancer’s management IP address as the discovery target. ServiceNow documents that the management IP is the address returned by Discovery for a load balancer by default.\n\n**Learn more:** [Discovery IP address configuration](https://www.servicenow.com/docs/r/it-operations-management/discovery/discovery-ip-address-configuration.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 85,
+      "question": "In Service Mapping, which of the following icons indicates a credential error on the Service map?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yellow triangle",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Generic application",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Question mark",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Red stop sign",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A yellow triangle is the Service Mapping warning indicator for a credential error, signaling that authentication credentials required during discovery or mapping could not be used successfully.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 86,
+      "question": "When creating a Discovery Pattern, which operation terminates the Identification or Connection Section when a condition is not satisfied?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Get Process",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Match",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Parse URL",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Get Registry Key",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The **Match** operation evaluates a condition against discovered data. If the condition does not match, it terminates the current Identification or Connection Section, preventing that section from continuing for a nonmatching target.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 87,
+      "question": "What is the main role of Predictive Intelligence in Service Mapping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To identify application fingerprints to evaluate their relationships with CIs",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "To execute scheduled jobs to initiate application service mapping",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "To calculate the confidence level of application fingerprint connections",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "To monitor the readiness state of prerequisites",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Predictive Intelligence evaluates connections between application fingerprints, configuration items (CIs), and processes, ranking their relevance with a confidence level that indicates how likely each connection belongs to a service instance.\n\n**Learn more:** [ServiceNow: Discovery based on Predictive Intelligence](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/predictive-intelligence-discovery.html?contentId=5X12J1DjQzVs4I_UuM9MVA)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 88,
+      "question": "When Service Mapping discovery is running, which of the following is the root cause of the error: “Failed to access target system. Access is denied”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SSO authentication error",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "CLI permissions error",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Applicative permissions error",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Windows authentication error",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "An “Access is denied” failure during target-system discovery indicates a Windows authentication or authorization problem: the credentials used by the discovery process do not have sufficient access to the Windows target system.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 89,
+      "question": "Which one of the following best describes Reconciliation Rules (Reconciliation Definitions)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Consists of one or more Identifier Entries that specify the Criterion attributes that Uniquely identifies a CI",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Specifies which data sources can update a configuration item (CI) or set of CI attributes",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Tracks duplicate CIs until resolved",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Reclassifies CIs into parent or child tables",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "ServiceNow reconciliation rules define which data sources are authorized to update a configuration item (CI) or specific CI attributes, including source precedence where multiple sources can supply values. [ServiceNow: Reconciliation rules](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/r_ReconciliationRulesPrinciples.html?contentId=HyzoVy67_JsB1rvkRFgkWg)\n\n**Learn more:** [ServiceNow — Reconciliation rules](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/r_ReconciliationRulesPrinciples.html?contentId=HyzoVy67_JsB1rvkRFgkWg)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 90,
+      "question": "In Service Mapping, which of the following represents the sections that make up a Discovery Pattern?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Process Detection. Identification Section, and Extension Section",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Entry Point, Identification Section, Connection Section",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Host Detection, Entry Point, Identification Section",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Identification Section, Connection Section, and Extension Section",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A Discovery Pattern consists of an Identification section that identifies the configuration item, a Connection section that discovers its outbound connections, and an Extension section that can enhance pattern behavior without changing the identification logic.\n\n**Learn more:** [Enhance patterns without modifying identification sections](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/modify-pattern-using-extensions.html?contentId=wXXhlAAxiDQ7D7u0eRdCFw) · [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 91,
+      "question": "For Service Mapping and Discovery, from which of the following sources do new and updated patterns become available between ServiceNow releases?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ServiceNow Doc Site",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "ServiceNow Store",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "ServiceNow Now Support",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "ServiceNow Community",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "ServiceNow releases new Discovery and Service Mapping patterns through the ServiceNow Store, including updates between major ServiceNow family releases. Major releases subsequently incorporate patterns that were previously released through the Store.\n\n**Learn more:** [Available on-premise discovery patterns](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 92,
+      "question": "Using Pattern Designer, which of the following Delimited Text Parsing Strategies could be used to parse `CO` from the string?\n\n`Location,Denver,CO`",
+      "options": [
+        {
+          "label": "A",
+          "text": "Delimiter of a comma and position 3",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Delimiter of Location, and position 2",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Delimiter of Denver and position 2",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Delimiter of a comma and position 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A comma splits the value into three fields: `Location`, `Denver`, and `CO`. Because Delimited Text parsing in Pattern Designer uses one-based positions, `CO` is at position 3.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 93,
+      "question": "Which of the following best defines an Entry Point?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A method by which a user interacts with a service or a CI interacts with another CI",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "A type of communication taking place between applications",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "A template of attributes that define a communication type between applications",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "A Host::Hosted on relation between CIs",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An entry point is the point at which a client accesses a service instance. It represents the means by which a user or another CI reaches that service, such as through a URL or network endpoint. ServiceNow models entry points as endpoint CIs and begins Service Mapping from them.\n\n**Learn more:** [Create entry point types for Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/t_CreateEntryPoint.html?contentId=bxoVhh4uja9nPxLTIm6Jpg)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 94,
+      "question": "Which of the following is the output of the regular expression `(\\d\\{2\\}:\\d\\{2\\}:\\d\\{2\\})` when applied to this string?\n\n`2014/02/07-17:49:36`",
+      "options": [
+        {
+          "label": "A",
+          "text": "174936",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "17:49",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "49:36:00",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "17:49:36",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "`\\d{2}` matches exactly two digits, and the literal colons require a time in `HH:MM:SS` form. The matching substring is `17:49:36`.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 95,
+      "question": "Which one of the following most accurately describes a MID Server?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Operating System",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "JAR File",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Agent",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Java Application",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A ServiceNow MID Server is a Java application that runs on a server in the local network, commonly as a Windows service or UNIX daemon, to enable communication and data movement between a ServiceNow instance and external systems.\n\n**Learn more:** [ServiceNow MID Server documentation](https://www.servicenow.com/docs/r/servicenow-platform/mid-server/mid-server-landing.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 96,
+      "question": "If a customer needs to track a new hardware configuration item in its own new table, and no baseline class is defined, which action can be performed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Create a new table by extending the Configuration Item [cmdb_ci] table",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It is never recommended to build a new table",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Create a new table by extending the Task [task] table",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Create a new table by extending the Application [cmdb_ci_appl] table",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A custom configuration-item class can be created by extending an existing CI class. The Configuration Item [cmdb_ci] table is the base CI table, so extending it creates a dedicated table that remains in the CMDB hierarchy. Task [task] is for work records, while Application [cmdb_ci_appl] is a specialized CI branch rather than the general parent for new hardware types.\n\n**Learn more:** [ServiceNow: Create a CI class](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/t_CreateCIType.html?contentId=gulNQcIL7wf6aBBzIztOrQ) · [ServiceNow: CMDB tables descriptions](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/cmdb-tables-details.html?contentId=rHIqQF8D8rwJoMrBCjGH7A)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 97,
+      "question": "How many ServiceNow instances may a single MID Server connect to?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Up to 255",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Unlimited",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A MID Server is configured to communicate with one ServiceNow instance through that instance’s ECC queue; it is not shared as one running MID Server connection across multiple instances.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 98,
+      "question": "Which one of the following best represents a well-designed, scalable selection of Criterion attributes for a new application Identification Rule (CI Identifier), considering application upgrades or the possibility that the application is installed more than once on the same server?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class, Installation Directory",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Class, Configuration File Name",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Class, Discovery Source",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Class, Version",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Class, Last Discovered",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A CI identification rule should use a set of attributes that uniquely identifies the CI. Combining the CI class with the installation directory differentiates separate instances of the same application on one server, while avoiding a version value that can change during an upgrade. ServiceNow defines criterion attributes as the attribute set that uniquely identifies a CI.\n\n**Learn more:** [ServiceNow: Create a CI identification rule](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/t_CreateCIIdentificationRule.html) · [ServiceNow: Identification rules](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/c_IdentificationRules.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 99,
+      "question": "To allow Service Mapping to successfully discover UNIX targets, which SSH credential can be granted to a user with limited privileges?",
+      "options": [
+        {
+          "label": "A",
+          "text": "RDP privileges",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "root privileges",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "domain access and local administrator privileges",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "WMI privileges",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "selective sudo (or sudo equivalent) access",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A non-root SSH user can receive selective `sudo` (or an equivalent) permission for only the discovery commands that require elevated rights. This allows Service Mapping to run required privileged commands without granting unrestricted root access.\n\n**Learn more:** [ServiceNow: SSH credentials](https://www.servicenow.com/docs/r/xanadu/platform-security/connections-and-credentials/r_SSHCredentialsForm.html?contentId=YYWRSFk3gLsriLvPX5otaA)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 100,
+      "question": "In the image below, which of the following best shows how the **ticket-monster** application is presented?\n\n![Question Image](https://cdn.examcademy.com/images/questions/1784225694250-oh9fg0w9.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "as a subordinate Service",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "as an exclusion",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "as a cluster member",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "as an inclusion",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A web application deployed as a WAR within an application server is modeled as an inclusion of the hosting application CI. ServiceNow documents that a child application CI can be hidden within an inclusion when its parent application CI is already part of an application service; an inclusion represents containment, not a separate service dependency or cluster membership.\n\n**Learn more:** [Manually add CIs to an application service](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/manually-add-ci-to-business-service.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 101,
+      "question": "Which of the following ServiceNow Discovery phases determines whether a device should be created or updated in the CMDB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Port Scan",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Identification",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Reconciliation",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Classification",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Identification phase checks for a matching configuration item (CI) in the CMDB. A match can be updated, while no match can result in creation of a new CI. Reconciliation controls which authorized source may update CI attributes, rather than deciding whether the CI exists. [ServiceNow: How Discovery identifiers work](https://www.servicenow.com/docs/r/it-operations-management/discovery/c_HowDiscoveryIdentifiersWork.html?contentId=wR1lIbwSkx6H5KJyR130Ew)\n\n**Learn more:** [How Discovery identifiers work](https://www.servicenow.com/docs/r/it-operations-management/discovery/c_HowDiscoveryIdentifiersWork.html?contentId=wR1lIbwSkx6H5KJyR130Ew) · [Components and process of Identification and Reconciliation](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/c_CompsandProcessIDandReconcil.html?contentId=aNIELqb~b2PdcbKv4cQZ~A)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 102,
+      "question": "Which of the following is the default interval at which a MID Server checks for upgrades?",
+      "options": [
+        {
+          "label": "A",
+          "text": "15 minutes",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "30 minutes",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "5 minutes",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "60 minutes",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A MID Server checks with its ServiceNow instance every hour to determine whether another version is available for upgrade. Therefore, the default interval is 60 minutes.\n\n**Learn more:** [ServiceNow: MID Server upgrades](https://www.servicenow.com/docs/r/zurich/servicenow-platform/mid-server/c_UpgradeAndTestMIDServer.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 103,
+      "question": "Which of the following ServiceNow modules do you need to navigate to in order to convert legacy business services to application services in bulk instead of one at a time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Application Services",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Business Applications",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Services",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Applications",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Services module displays legacy business service records and provides the bulk action to convert selected records into application services. The Application Services module is used to work with the resulting application-service records, not as the bulk-conversion entry point.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 104,
+      "question": "From the Discovery Pattern list, when using the **Actions on selected rows** option **Export patterns with CMDB items**, an update set is created containing the modified pattern and which of the following related items? (select 3)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Extension Section",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Identification Rules",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Reconciliation Rules",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "CIs with a Discovery Source of ServiceWatch stored in the Configuration items[cmdb_ci] ta-ble",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "CIs with a Discovery Source of ServiceWatch stored in the Application[cmdb_ci_appl] table",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The export includes extension sections as pattern-related items and includes associated CMDB identifiers plus hosting and reconciliation rules. Therefore, the included related items are the extension section, identification rules, and reconciliation rules.\n\n**Learn more:** [ServiceNow: Copy patterns from one instance to another](https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/export-patterns.html)",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 105,
+      "question": "Which of the following benefits can a service map provide during incident resolution? (select 3)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Quickly identifies any recent incidents that occurred on components of the impacted service.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Narrows down possible affected components when a service is impacted.",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Helps reduce the number of unplanned changes in a customer environment.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Helps pinpoint code errors after a faulty application is identified.",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Quickly identifies any recent changes performed on components of the impacted service.",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A service map shows the CIs that compose a service and their relationships, helping responders identify the components that may be affected by a service disruption. It can also surface related incident and change information for those components, providing useful recent operational context during resolution.\n\n**Learn more:** [Explore — Unified Map](https://www.servicenow.com/docs/r/servicenow-platform/unified-map/cmdb-workspace-unified-map.html) · [View an application service map in base system](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/app-service-map-base-system.html)",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 106,
+      "question": "Assume that the Apache Web Server Identification Rule (CI Identifier) is configured as shown with these Criterion attributes:\n\nClass -\n\nConfiguration file -\n\nVersion -\n\n![Question Image](https://cdn.examcademy.com/images/questions/1783959320718-igou6v4f.png)\n\nYesterday, an Apache Web Server CI was discovered during Service Mapping. Today, the application owner upgraded the Apache Web Server to a different version and reran service discovery. What will occur in the CMDB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A duplication error will occur.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "A new Apache Web Server CI is created.",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "The existing Apache Web Server CI will be reconciled with the upgraded Apache Web Server CI and its version will be updated.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The Apache Web Server CI will be reclassified as a Web Server CI.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An Identification and Reconciliation Engine (IRE) CI identifier uses its configured criterion attributes as the unique attribute set for matching an incoming CI to an existing record. When Version is part of that set, changing the version prevents the new discovery result from matching the existing Apache Web Server CI; therefore, IRE creates a new Apache Web Server CI.\n\n**Learn more:** [ServiceNow: Identification rules](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/c_IdentificationRules.html?contentId=U78sTHkcRxmg~sYYjwgqgg) · [ServiceNow: Configuring CMDB Identification and Reconciliation](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/configuring-ire.html?contentId=Qy3dDh~jSw5JICJGU2x7zg)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 107,
+      "question": "When preparing for a Service Mapping engagement and deploying MID Servers in a customer environment, which outbound port must be open from the customer environment so that the MID Server(s) can communicate with the customer’s ServiceNow instance hosted in the ServiceNow cloud?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8080",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "443",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "80",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "636",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A MID Server initiates secure HTTPS/TLS communication to its ServiceNow instance over TCP port 443. The customer network must permit this outbound traffic; no inbound connection to the MID Server is required.\n\n**Learn more:** [Prepare network connections for MID Servers](https://www.servicenow.com/docs/r/servicenow-platform/mid-server/c_MIDServerConnectionPrerequisites.html?contentId=5qJDpf5~ztPDA7nup_6~xQ)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 108,
+      "question": "Which of the following statements best describes this URL: `https://&lt;Instance_URL&gt;/SaCmdManager.do?ip=198.51.100.66`?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The user is starting the Command Line Console and is able to send commands to the host 198.51.100.66.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The user is starting the Command Line Console and explicitly directs Service Mapping to use the MID Server 198.51.100.66 to execute commands.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "This is not a valid URL for Service Mapping.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The user is starting the Command Line Console and is able to send commands against the ServiceNow instance at 198.51.100.66.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "`SaCmdManager.do` opens the Service Mapping Command Line Console, and the `ip` parameter specifies the target host for command execution. MID Server selection is handled separately according to applicable selection criteria; the target IP does not explicitly designate a MID Server.\n\n**Learn more:** [MID Server selection](https://www.servicenow.com/docs/r/servicenow-platform/mid-server/c_MIDServerSelector.html) · [Accessing Unix terminal from ServiceNow](https://www.servicenow.com/community/itom-forum/accessing-unix-terminal-from-servicenow/td-p/1015669)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 109,
+      "question": "Which of the following may be benefits of implementing Service Mapping? (select 4)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reduced ongoing service map maintenance effort as a result of automated map updates",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Faster service issue resolution and reduced downtime due to better root cause analysis",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Improved Software Asset Management capabilities",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Reduction in effort to create service maps",
+          "isCorrect": true
+        },
+        {
+          "label": "E",
+          "text": "Reduction in change related incidents due to improved service visibility during change planning",
+          "isCorrect": true
+        },
+        {
+          "label": "F",
+          "text": "More accurate alerts from monitoring tools",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping automatically builds and updates maps of application-service components and dependencies. This reduces map-creation and maintenance effort, helps teams identify the CI causing a service issue for faster resolution, and provides dependency visibility for assessing impact during change planning. It is not a Software Asset Management capability, and alert-generation accuracy remains a function of the monitoring tools rather than Service Mapping.\n\n**Learn more:** [Service Mapping product overview](https://www.servicenow.com/products/service-mapping.html) · [Application service analysis and maintenance using classic Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.html)",
+      "isMultiple": true,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 110,
+      "question": "A customer has recently deployed check scanners in several branches across Europe. The scanners send scanned check images to the bank’s data center through a web service that passes through an F5 load balancer. The images then pass through the bank’s Apache web servers, are processed by an application server named ImageSmart, and are ultimately stored in a cluster of Oracle databases.\n\nThe bank’s tellers sign in to ImageSmart through a Citrix Portal and can review and approve the checks.\n\nWhich of the following most accurately represents the number of business services and entry points involved in this process?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One service and one entry point",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "One service and two entry points",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Two services and one entry point",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Two service and two entry points",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The scanned-check submission and the teller check-review/approval capability are separate business services. Clients access them through two distinct entry points: the scanner web service exposed through the F5 load balancer and the Citrix Portal used by tellers. In Service Mapping, an entry point is the point at which clients access a service instance, typically a URL or an IP-address-and-port combination.\n\n**Learn more:** [Map a single application service using classic Service Mapping](https://www.servicenow.com/docs/r/LZHoJyH9VPKmhdIph_6gSw/j6IuNOViXBq0~~TBDJ6mIQ)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 111,
+      "question": "Which of the following statements is true about variables defined in an Identification Section?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Identification Section variables can also be used in all other Identification Sections in any pattern.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Identification Section variables can also be used in Parent CI Types.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Identification Section variables can also be used in all other Identification Sections in the same pattern.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Identification Section variables can also be used in Connection Sections for any pattern.",
+          "isCorrect": false
+        },
+        {
+          "label": "E",
+          "text": "Identification Section variables can also be used in Connection Sections for the same pattern.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Variables defined in an Identification Section are available to all other Identification Sections within the same pattern. Their scope does not extend to different patterns, parent CI types, or Connection Sections.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 112,
+      "question": "In Event Management, when an Event does not supply a Message key, which Alert fields are combined to populate the Alert's Message key?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Task, Description, Created",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Node, Type, Resource, Number",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Source, Number, Task",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Source, Node, Type, Resource",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A missing Message key is generated using the event identity fields Source, Node, Type, and Resource (with Metric Name also included by current ServiceNow documentation when available). Therefore, the listed field combination that matches the generated key is Source, Node, Type, and Resource.\n\n**Learn more:** [ServiceNow Event identifiers](https://www.servicenow.com/docs/r/it-operations-management/event-management/c_EMEventIdentifier.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 113,
+      "question": "Reconciliation Rules for the Application `[cmdb_ci_appl]` table are configured identically for the following data sources, with priorities set as listed:\n\n- ServiceNow — Priority 100\n- Altiris — Priority 200\n- SCCM — Priority 300\n\nWhich of the following statements is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "If an Application CI is discovered by ServiceNow, then the same Application CI is discovered by Altiris, an update is allowed",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "If an Application CI is discovered by ServiceNow, then the same Application CI is discovered by SCCM, an update is allowed",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "If an Application CI is discovered by Altiris, then the same Application CI is discovered by ServiceNow, an update is allowed",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "If an Application CI is discovered by Altiris, then the same Application CI is discovered by SCCM, an update is allowed",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Static CMDB reconciliation rules accept a subsequent update from the same source or a source with higher priority. Since lower priority numbers represent higher precedence, ServiceNow at priority 100 can update an Application CI previously updated by Altiris at priority 200.\n\n**Learn more:** [Create a CI reconciliation rule](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/create-reconciliation-rule.html?contentId=4N2THgn8Dj8_B9coNoQiBg)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 114,
+      "question": "What is a key feature of Service Mapping that uses machine learning-powered mapping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It builds application clusters using tag-based conditions.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "It relies on traffic-based information to predict service maps.",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It requires manual addition of configuration items.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "It uses patterns to identify configuration details.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Machine learning-powered Service Mapping analyzes traffic-based information to infer service relationships and predict service maps.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Portal, Knowledge Management, Service Catalog, Communities and Performance Analytics"
+      ]
+    },
+    {
+      "id": 115,
+      "question": "Which of the following describes when the MID Server `config.xml` file is read and used?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Config.xml file updated and saved",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Config.xml file created and saved",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "MID Server application stop",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "MID Server application start",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The MID Server loads its `config.xml` settings when the MID Server application starts. Updating or creating the file alone does not cause the running application to reload it.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 116,
+      "question": "Which of the following regular expressions captures the host, port, and path from this MySQL connection string?\n\n`jdbc:mysql://localhost:3306/myDatabase?profileSQL=true`\n\n![Question Image](https://cdn.examcademy.com/images/questions/1784225699444-3bwgu97n.png)",
+      "options": [
+        {
+          "label": "A",
+          "text": "*\\/\\/([\\w\\.]+):(\\d+)\\/(\\w+)",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "*:\\/\\/([\\w\\.-_]+):(\\w+)\\/(\\w+)",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "*:\\/\\/(\\d{1,3}.\\d{1,3}.\\d{1,3}.\\d{1,3}+):(\\d+)",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "jdbc:mysql:\\/\\/([\\w\\.]):(\\d+)\\/(\\w+)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The host is `localhost`, the port is the numeric value `3306`, and the path is `myDatabase`. A hostname capture such as `([\\w\\.]+)`, followed by a digit-only port capture `([\\d]+)` and a path capture `([\\w]+)`, matches those three components in order. An IPv4-specific pattern does not apply to `localhost`, and a one-character hostname capture cannot match the full host name.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 117,
+      "question": "What function does Predictive Intelligence serve in ML-powered Service Mapping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It generates connection suggestions based on processed data.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It monitors the performance of scheduled jobs.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "It activates and manages ADME probes for discovery.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "It displays the readiness status of application services.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Predictive Intelligence applies machine learning to processed discovery data to recommend likely connections, helping create high-fidelity service maps with less manual work.\n\n**Learn more:** [ServiceNow Q4 2022 Store Release Fact Sheet](https://downloads.docs.servicenow.com/enus/tokyo/upgrade/fact-sheet-q4-2022.pdf) · [ServiceNow Utah Release Fact Sheet](https://downloads.docs.servicenow.com/enus/utah/upgrade/utah-fact-sheet.pdf)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 118,
+      "question": "In Service Mapping, which of the following best describes the discovery process after an Entry Point has been configured?",
+      "options": [
+        {
+          "label": "A",
+          "text": "For each pattern that supports the Entry Point Type, run identification Sections until one finishes successfully and then run each Connection Section for the pattern.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "For each pattern that supports the Entry Point Type, run all the identification Sections that finish successfully and then run each Connection Section for the pattern.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "For each pattern that supports the Entry Point Type, run identification Sections until one finishes successfully and then run Connection Sections until one finishes successfully.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "For each pattern that supports the Entry Point Type, run all the Identification Sections and run all Connection Sections.",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "For every pattern that supports the entry-point type, Service Mapping runs identification sections until one successfully identifies the CI. It then runs each connection section in that pattern to find the discovered CI’s outgoing connections. ServiceNow documents that a matching identification section discovers the CI, followed by connectivity sections that find outgoing connections.\n\n**Learn more:** [Pattern-based discovery in Service Mapping](https://www.servicenow.com/docs/r/it-operations-management/service-mapping/pattern-based-discovery.html) · [Create or customize patterns](https://www.servicenow.com/docs/r/washingtondc/it-operations-management/discovery-and-service-mapping-patterns/t_CreatePatternPatDef.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 119,
+      "question": "Which risk most commonly can negatively affect a Service Mapping engagement?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The MID server resource requirements are beyond capacity of the customer",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "The customer is not using Active Directory for credential authentication",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The customer security team is not made aware early enough in the engagement of the credential requirements",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The customer external firewall only communicates on outbound port 80 and 443",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Service Mapping depends on suitable discovery credentials and the related security approvals. If the customer security team is not informed early about credential requirements, credential provisioning and access approvals can delay or prevent the engagement from progressing.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 120,
+      "question": "During ServiceNow Discovery, which of the following is created after a credential is successfully used to access a device for the first time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Credential Vault",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Credential Lock",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Credential Affinity",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Credential Store",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Credential Affinity is the association between a device and the credentials that successfully accessed it. Discovery creates this association after identifying the working credentials, so later discovery activity can use the matching credentials for that device.\n\n**Learn more:** [Credential affinity for Discovery and Orchestration](https://www.servicenow.com/docs/r/platform-security/connections-and-credentials/c_CredentialAffinity.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    },
+    {
+      "id": 121,
+      "question": "In Service Mapping, which of the following can help determine which Patterns, Identification Sections, Connection Sections, and Steps are attempted?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Workflow Log",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Discovery Log",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "System Log",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "ECC Log",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Discovery Log is the execution record for pattern-based discovery. Its Horizontal Discovery Log identifies the pattern selected for execution and displays identification-section entries with the results of the operations within them, enabling analysis of the pattern sections and steps that ran or were attempted. [ServiceNow: Discovery log details](https://www.servicenow.com/docs/r/it-operations-management/discovery/discovery-log.html)\n\n**Learn more:** [ServiceNow: Discovery log details](https://www.servicenow.com/docs/r/it-operations-management/discovery/discovery-log.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 122,
+      "question": "In Service Mapping, what causes an application to be identified as a Generic application?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No Pattern Identification Section matches",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "No Pattern Identification and Connection Section matches",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "No Identification Rule exists",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "No Pattern Connection Section matches",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A Generic application is created when no pattern Identification Section successfully matches the discovered application. Connection Sections are evaluated for application relationships after an application has been identified.",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Engagement Methodology and Project Planning"
+      ]
+    },
+    {
+      "id": 123,
+      "question": "In ServiceNow Discovery, which of the following typically queries target hosts to collect discovery data?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3P Scripts",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Sensors",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Classifiers",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Probes",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Discovery probes run against target hosts to collect information. The MID Server launches probes, and sensors process the returned data; classifiers select the probes to trigger.\n\n**Learn more:** [ServiceNow: Discovery probes and sensors](https://www.servicenow.com/docs/r/it-operations-management/discovery/c_DiscoveryProbesAndSensors.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management Integration"
+      ]
+    },
+    {
+      "id": 124,
+      "question": "When a Windows Server is reclassified from the Server [cmdb_ci_server] table to the Windows Server [cmdb_ci_win_server] table, which of the following describes the process that took place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Class Change",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "Class Upgrade",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Class Switch",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Class Downgrade",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A class upgrade reclassifies a CI from a general parent class to a more specific child class. Windows Server (`cmdb_ci_win_server`) is a specialized descendant of Server (`cmdb_ci_server`), so this reclassification is an upgrade.\n\n**Learn more:** [Configure CI reclassification during IRE processing](https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/c_CIReclassification.html)",
+      "isMultiple": false,
+      "isMatching": false,
+      "matchingPairs": [],
+      "source": "CIS-SM",
+      "tags": [
+        "Customer Service Management System Setup and Configuration"
+      ]
+    }
+  ]
+}
